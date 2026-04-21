@@ -83,7 +83,7 @@ ATM-Cash-Optimization/
 ### 1️⃣ Clone & Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ATM-Cash-Optimization.git
+git clone https://github.com/Fahadijaz0341/ATM_CASH_OPTI.git
 cd ATM-Cash-Optimization
 
 # Create and activate virtual environment
